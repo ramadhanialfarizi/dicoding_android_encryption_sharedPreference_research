@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.dicoding.mysimplelogin">
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- menghindar error:
+         Manifest merger failed : uses-sdk:minSdkVersion 16 cannot be smaller than version 23 declared in library
+
+         karena Jetpack Security hanya berjalan di API 23 (Marshmallow) ke atas
+        -->
+    <uses-sdk tools:overrideLibrary="androidx.security"/>
 
     <application
         android:icon="@mipmap/ic_launcher"
